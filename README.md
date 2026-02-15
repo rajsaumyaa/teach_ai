@@ -1,4 +1,4 @@
-🌾 AI-Based Smart Decision Support System for Rural Sustainability 🚜
+## AI-Based Smart Decision Support System for Rural Sustainability 🚜
 
 An intelligent, cloud-native platform designed to empower rural communities with localized, data-driven agricultural insights. The system integrates crop planning, irrigation management, and sustainability practices into one unified and user-friendly interface.
 
